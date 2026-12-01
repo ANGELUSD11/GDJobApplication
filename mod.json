@@ -1,0 +1,20 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "angelus11.job-application",
+	"name": "Job Application",
+	"version": "v1.0.0",
+	"developer": "ANGELUS11",
+	"description": "Fill out a 100% serious job application at CUBE CORP from the main menu. Spoiler: you're not getting hired.",
+	"tags": ["joke", "interface"],
+	"links": {
+		"source": "https://github.com/ANGELUSD11/GDJobApplication"
+	},
+	"resources": {
+		"sprites": [
+			"resources/*.png"
+		]
+	}
+}
